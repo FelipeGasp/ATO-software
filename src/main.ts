@@ -2,7 +2,7 @@ import { TrainFrotaI } from "./entities/TrainFrotaI";
 
 class Main {
     public static async main(): Promise<void> {
-        const dt = 0.50
+        const dt = 1
         let time = 0
         const newTrain = new TrainFrotaI(true, 0.05);
         const simulation = setInterval(()=>{

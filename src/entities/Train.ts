@@ -7,6 +7,7 @@ export class Train {
     private randomFailure: boolean;
     private failureRate: number;
     private positonAtLine: number;
+    private maxSpeed: number;
 
     constructor(acceleration: number, deceleration: number, randomFailure: boolean, failureRate: number) {
         this.acceleration = acceleration;
@@ -17,6 +18,7 @@ export class Train {
         this.randomFailure = randomFailure;
         this.failureRate = failureRate;
         this.positonAtLine = 0;
+        this.maxSpeed = 100;
     }
 
     public openLeftDoor(): void {
@@ -40,6 +42,11 @@ export class Train {
     }
 
     public accelerate(percent: number, dt: number): void {
+        const speed = this.getCurrentSpeed();
+        const maxSpeed = this.maxSpeed;
+        if(speed >= maxSpeed){
+            return;
+        }
         const powerToApply = this.acceleration * percent / 100;
         const speedToIncrease = (powerToApply * dt) * 3.6;
         this.currentSpeed += speedToIncrease;
