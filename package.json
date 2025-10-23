@@ -1,0 +1,24 @@
+{
+  "name": "ato-software",
+  "version": "1.0.0",
+  "description": "Projeto em NodeJS que tenta simular o comportamento de softwares ATO's empregados em linhas ferreas.",
+  "main": "src/main.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FelipeGasp/ATO-software.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FelipeGasp/ATO-software/issues"
+  },
+  "homepage": "https://github.com/FelipeGasp/ATO-software#readme",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
